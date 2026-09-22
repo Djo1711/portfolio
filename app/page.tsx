@@ -1,3 +1,8 @@
+"use client";
+
+import { useLocale } from "@/lib/locale-context";
+
 export default function Home() {
-  return <main className="p-8 text-white">Hello</main>;
+  const { content } = useLocale();
+  return <main className="p-8 text-white">{content.hero.name}</main>;
 }
