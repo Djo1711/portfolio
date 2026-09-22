@@ -5,6 +5,7 @@ import { Hero } from "@/components/hero";
 import { About } from "@/components/about";
 import { Projects } from "@/components/projects";
 import { SelfHostedInfra } from "@/components/self-hosted-infra";
+import { Skills } from "@/components/skills";
 
 export default function Home() {
   return (
@@ -14,6 +15,7 @@ export default function Home() {
       <About />
       <Projects />
       <SelfHostedInfra />
+      <Skills />
     </>
   );
 }
