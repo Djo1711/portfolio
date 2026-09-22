@@ -9,9 +9,19 @@ const spaceGrotesk = Space_Grotesk({
   variable: "--font-space-grotesk",
 });
 
+const SITE_URL = "https://geoffroybl.dev"; // placeholder domain — update once the real domain is chosen and DNS is set up
+
 export const metadata: Metadata = {
-  title: "Geoffroy Boccon-Liaudet — Software Engineer",
-  description: "Full Stack Software Engineer portfolio.",
+  metadataBase: new URL(SITE_URL),
+  title: "Geoffroy Boccon-Liaudet — Software Engineer, Full Stack",
+  description:
+    "Full stack software engineer portfolio — 4 self-hosted production projects, infra on Hetzner with Docker, Coolify and Traefik.",
+  openGraph: {
+    title: "Geoffroy Boccon-Liaudet — Software Engineer, Full Stack",
+    description:
+      "Full stack software engineer portfolio — 4 self-hosted production projects, infra on Hetzner with Docker, Coolify and Traefik.",
+    type: "website",
+  },
 };
 
 export default function RootLayout({
