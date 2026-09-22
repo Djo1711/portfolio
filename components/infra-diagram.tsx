@@ -22,9 +22,9 @@ export function InfraDiagram() {
       ))}
       {APPS.map((app, i) => (
         <g key={app}>
-          <line x1="80" y1="98" x2={200 + i * 30} y2="118" stroke="currentColor" strokeWidth="1" opacity="0.6" />
-          <rect x={170 + i * 30} y="118" width="55" height="24" rx="5" fill="none" stroke="currentColor" strokeWidth="1.2" />
-          <text x={197 + i * 30} y="133" textAnchor="middle" fontSize="6" fill="currentColor">
+          <line x1="80" y1="118" x2={40 + i * 70} y2="118" stroke="currentColor" strokeWidth="1" opacity="0.6" />
+          <rect x={10 + i * 70} y="118" width="60" height="24" rx="5" fill="none" stroke="currentColor" strokeWidth="1.2" />
+          <text x={40 + i * 70} y="133" textAnchor="middle" fontSize="6" fill="currentColor">
             {app}
           </text>
         </g>
