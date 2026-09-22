@@ -4,6 +4,7 @@ import { Nav } from "@/components/nav";
 import { Hero } from "@/components/hero";
 import { About } from "@/components/about";
 import { Projects } from "@/components/projects";
+import { SelfHostedInfra } from "@/components/self-hosted-infra";
 
 export default function Home() {
   return (
@@ -12,6 +13,7 @@ export default function Home() {
       <Hero />
       <About />
       <Projects />
+      <SelfHostedInfra />
     </>
   );
 }
