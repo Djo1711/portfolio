@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Inter, Space_Grotesk } from "next/font/google";
 import { LocaleProvider } from "@/lib/locale-context";
+import { SITE_URL } from "@/lib/site";
 import "./globals.css";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
@@ -8,8 +9,6 @@ const spaceGrotesk = Space_Grotesk({
   subsets: ["latin"],
   variable: "--font-space-grotesk",
 });
-
-const SITE_URL = "https://geoffroybl.dev"; // placeholder domain — update once the real domain is chosen and DNS is set up
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),

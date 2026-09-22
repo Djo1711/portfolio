@@ -22,8 +22,12 @@ const STORAGE_KEY = "portfolio-locale";
 
 function detectInitialLocale(): Locale {
   if (typeof window === "undefined") return "en";
-  const stored = window.localStorage.getItem(STORAGE_KEY);
-  if (stored === "en" || stored === "fr") return stored;
+  try {
+    const stored = window.localStorage.getItem(STORAGE_KEY);
+    if (stored === "en" || stored === "fr") return stored;
+  } catch {
+    // localStorage blocked — fall through to language detection
+  }
   return window.navigator.language.toLowerCase().startsWith("fr") ? "fr" : "en";
 }
 
@@ -37,9 +41,17 @@ export function LocaleProvider({ children }: { children: ReactNode }) {
     setLocaleState(detectInitialLocale());
   }, []);
 
+  useEffect(() => {
+    document.documentElement.lang = locale;
+  }, [locale]);
+
   const setLocale = (next: Locale) => {
     setLocaleState(next);
-    window.localStorage.setItem(STORAGE_KEY, next);
+    try {
+      window.localStorage.setItem(STORAGE_KEY, next);
+    } catch {
+      // localStorage blocked — in-memory state still updates
+    }
   };
 
   const content = useMemo(() => getContent(locale), [locale]);
