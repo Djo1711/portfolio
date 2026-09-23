@@ -12,13 +12,13 @@ const spaceGrotesk = Space_Grotesk({
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: "Geoffroy Boccon-Liaudet — Software Engineer, Full Stack",
+  title: "Geoffroy Boccon-Liaudet - Software Engineer, Full Stack",
   description:
-    "Full stack software engineer portfolio — 4 self-hosted production projects, infra on Hetzner with Docker, Coolify and Traefik.",
+    "Full stack software engineer portfolio - 4 self-hosted production projects, infra on Hetzner with Docker, Coolify and Traefik.",
   openGraph: {
-    title: "Geoffroy Boccon-Liaudet — Software Engineer, Full Stack",
+    title: "Geoffroy Boccon-Liaudet - Software Engineer, Full Stack",
     description:
-      "Full stack software engineer portfolio — 4 self-hosted production projects, infra on Hetzner with Docker, Coolify and Traefik.",
+      "Full stack software engineer portfolio - 4 self-hosted production projects, infra on Hetzner with Docker, Coolify and Traefik.",
     type: "website",
   },
 };

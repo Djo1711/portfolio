@@ -26,7 +26,7 @@ function detectInitialLocale(): Locale {
     const stored = window.localStorage.getItem(STORAGE_KEY);
     if (stored === "en" || stored === "fr") return stored;
   } catch {
-    // localStorage blocked — fall through to language detection
+    // localStorage blocked - fall through to language detection
   }
   return window.navigator.language.toLowerCase().startsWith("fr") ? "fr" : "en";
 }
@@ -50,7 +50,7 @@ export function LocaleProvider({ children }: { children: ReactNode }) {
     try {
       window.localStorage.setItem(STORAGE_KEY, next);
     } catch {
-      // localStorage blocked — in-memory state still updates
+      // localStorage blocked - in-memory state still updates
     }
   };
 
