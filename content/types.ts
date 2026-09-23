@@ -34,6 +34,7 @@ export interface ProjectContent {
   angle: string;
   liveUrl: string;
   githubUrl: string | null;
+  image?: string;
 }
 
 export interface ProjectsContent {
@@ -62,7 +63,8 @@ export interface ExperienceItem {
   role: string;
   location: string;
   period: string;
-  summary: string;
+  intro: string;
+  highlights: string[];
 }
 
 export interface ExperienceContent {

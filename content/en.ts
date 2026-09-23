@@ -41,6 +41,7 @@ export const en: SiteContent = {
         angle: "In production, used by a real club - built in my role as team captain and board member.",
         liveUrl: "https://gvvb.fr",
         githubUrl: null,
+        image: "/projects/gvvb.webp",
       },
       {
         id: "metron-pricing",
@@ -52,6 +53,7 @@ export const en: SiteContent = {
         angle: "The most technical project - financial modeling meets a real product, a good showcase of depth.",
         liveUrl: "https://metron-pricing.fr",
         githubUrl: null,
+        image: "/projects/metron-pricing.png",
       },
       {
         id: "rubiks-clock",
@@ -63,6 +65,7 @@ export const en: SiteContent = {
         angle: "A playful project - shows range and that I enjoy coding beyond client work.",
         liveUrl: "https://rubiksclock.fr",
         githubUrl: null,
+        image: "/projects/rubiks-clock.png",
       },
       {
         id: "soiree-popcorn",
@@ -74,6 +77,7 @@ export const en: SiteContent = {
         angle: "A social/UX-driven project - shows product sense, not just engineering.",
         liveUrl: "https://soireepopcorn.fr",
         githubUrl: null,
+        image: "/projects/soiree-popcorn.png",
       },
     ],
   },
@@ -106,32 +110,48 @@ export const en: SiteContent = {
         role: "Software Engineer",
         location: "Paris, France",
         period: "Feb-Aug 2026",
-        summary:
-          "Wakam is a French B2B2C digital insurer and Europe's leading embedded-insurance player, distributing white-label insurance products through 80+ partners in 32 countries. On the Partner Data eXchange (PDX) team, I first contributed to the team's existing Python/FastAPI data API, then helped design and build its replacement from scratch after the team decided to retire the legacy partner portal: a React/TypeScript frontend, a C#/.NET backend-for-frontend, Auth0-based authentication, and a full access-rights model, developed mostly through mob programming with two senior engineers. I also ran a Locust-based load-testing campaign on the partner API and wrote the architecture decision record for the access-rights design. By the end of the internship the new portal was live in production, with its first partners submitting real data through it.",
+        intro:
+          "French B2B2C digital insurer, Europe's leading embedded-insurance player, live in 32 countries.",
+        highlights: [
+          "Helped design and build a brand-new partner portal from scratch: React/TypeScript frontend, C#/.NET backend-for-frontend, Auth0 login.",
+          "Built it mostly through mob programming with two senior engineers - three keyboards, one screen.",
+          "Ran a Locust load-testing campaign on the partner API and wrote the ADR for the access-rights model.",
+          "Shipped to production before the internship ended, with the first partners already submitting real data.",
+        ],
       },
       {
         company: "Ampère (Renault Group)",
         role: "Data Engineer",
         location: "Aubevoye, France",
         period: "Apr-Aug 2025",
-        summary:
-          "Ampère is Renault Group's all-electric vehicle and software subsidiary, spun off in 2023 to lead the group's shift to sustainable mobility. Working with the thermal-comfort engineering team, which had no data specialist on site, I scraped and consolidated customer reviews of electric vehicles from automotive forums across ten countries to compensate for the lack of internal feedback outside France and Germany. I then built an NLP classification pipeline in Python (CamemBERT embeddings) to automatically flag which comments related to thermal comfort, iterating through overfitting and class-imbalance issues before reaching a 0.92 F1-score, and prototyped Spotfire dashboards to make the results usable by non-technical engineers.",
+        intro: "Renault Group's all-electric vehicle and software subsidiary, spun off in 2023.",
+        highlights: [
+          "Scraped and consolidated EV customer reviews from forums in ten countries to fill gaps in Renault's internal feedback data.",
+          "Built an NLP pipeline (CamemBERT) to auto-tag thermal-comfort complaints, going from overfit to a 0.92 F1-score.",
+          "Prototyped Spotfire dashboards so non-technical engineers could explore the results themselves.",
+        ],
       },
       {
         company: "Axibio",
         role: "IoT Engineering Assistant",
         location: "Puteaux, France",
         period: "Jan 2024",
-        summary:
-          "Axibio is a French environmental-tech startup that designs and operates smart collection points for food waste, used by restaurants and local municipalities. As an IoT engineering assistant, I tested and prepared the hardware (sensors, servo-motors, access-control units) used in on-site installations, helped maintain a partner database, and joined a three-day maintenance trip retrofitting units in the field.",
+        intro: "French cleantech startup building smart collection points for food waste.",
+        highlights: [
+          "Tested and wired the IoT hardware (sensors, servo-motors, access control) that goes inside each unit.",
+          "Spent three days in the field retrofitting units across France with the ops team.",
+        ],
       },
       {
         company: "Exclusive Networks",
         role: "Cybersecurity Support Intern",
         location: "Boulogne-Billancourt, France",
         period: "Dec 2022-Feb 2023",
-        summary:
-          "Exclusive Networks is a global cybersecurity solutions distributor, connecting security vendors like Fortinet and Palo Alto Networks with resellers worldwide. Shadowing the pre-sales and support engineering team, I was introduced to network fundamentals and the attack kill-chain, and earned the first three Fortinet NSE certifications.",
+        intro: "Global cybersecurity distributor, connecting vendors like Fortinet to resellers worldwide.",
+        highlights: [
+          "Shadowed the pre-sales and support engineers to learn networking fundamentals and the attacker's playbook.",
+          "Picked up the first three Fortinet NSE certifications along the way.",
+        ],
       },
     ],
     cvUrl: "/cv-geoffroy-boccon-liaudet.pdf",

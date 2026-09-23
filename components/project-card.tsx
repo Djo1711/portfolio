@@ -1,13 +1,26 @@
+import Image from "next/image";
 import type { ProjectContent } from "@/content/types";
 import { ProjectIllustration } from "./project-illustration";
 
 export function ProjectCard({ project }: { project: ProjectContent }) {
   return (
-    <article className="relative overflow-hidden rounded-2xl border border-white/10 bg-white/5 p-6 backdrop-blur-lg">
-      <div className="absolute inset-0 opacity-60">
-        <ProjectIllustration id={project.id} />
+    <article className="overflow-hidden rounded-2xl border border-white/10 bg-white/5 backdrop-blur-lg">
+      <div className="relative aspect-[16/10] w-full overflow-hidden border-b border-white/10 bg-bg-deep">
+        {project.image ? (
+          <Image
+            src={project.image}
+            alt={`${project.name} screenshot`}
+            fill
+            sizes="(min-width: 640px) 50vw, 100vw"
+            className="object-cover"
+          />
+        ) : (
+          <div className="h-full w-full opacity-60">
+            <ProjectIllustration id={project.id} />
+          </div>
+        )}
       </div>
-      <div className="relative z-10">
+      <div className="p-6">
         <div className="flex items-baseline justify-between gap-2">
           <h3 className="font-display text-lg font-semibold text-white">{project.name}</h3>
           <span className="font-mono text-xs text-white/50">{project.domain}</span>

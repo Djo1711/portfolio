@@ -42,6 +42,7 @@ export const fr: SiteContent = {
           "En prod, utilisé par un vrai club - construit dans le cadre de mon rôle de capitaine d'équipe et membre du bureau.",
         liveUrl: "https://gvvb.fr",
         githubUrl: null,
+        image: "/projects/gvvb.webp",
       },
       {
         id: "metron-pricing",
@@ -53,6 +54,7 @@ export const fr: SiteContent = {
         angle: "Le projet le plus technique - modélisation financière et produit réel, bonne preuve de profondeur.",
         liveUrl: "https://metron-pricing.fr",
         githubUrl: null,
+        image: "/projects/metron-pricing.png",
       },
       {
         id: "rubiks-clock",
@@ -64,6 +66,7 @@ export const fr: SiteContent = {
         angle: "Un projet ludique - montre la diversité et le plaisir de coder en dehors du travail client.",
         liveUrl: "https://rubiksclock.fr",
         githubUrl: null,
+        image: "/projects/rubiks-clock.png",
       },
       {
         id: "soiree-popcorn",
@@ -75,6 +78,7 @@ export const fr: SiteContent = {
         angle: "Un projet social/UX - montre le sens produit, pas seulement l'ingénierie.",
         liveUrl: "https://soireepopcorn.fr",
         githubUrl: null,
+        image: "/projects/soiree-popcorn.png",
       },
     ],
   },
@@ -107,32 +111,47 @@ export const fr: SiteContent = {
         role: "Software Engineer",
         location: "Paris, France",
         period: "Fév.-août 2026",
-        summary:
-          "Wakam est un assureur digital B2B2C français, leader européen de l'assurance embarquée, qui distribue des produits d'assurance en marque blanche via plus de 80 partenaires dans 32 pays. Au sein de l'équipe Partner Data eXchange (PDX), j'ai d'abord contribué à l'API de données existante de l'équipe (Python/FastAPI), avant de participer à la conception et au développement de bout en bout de son successeur, après la décision de l'équipe d'abandonner l'ancien portail partenaires : une interface React/TypeScript, un backend-for-frontend en C#/.NET, une authentification via Auth0 et un modèle complet de gestion des droits d'accès, développés en grande partie en mob programming avec deux ingénieurs seniors. J'ai aussi mené une campagne de tests de charge avec Locust sur l'API partenaires et rédigé la décision d'architecture (ADR) sur le modèle de droits d'accès. À la fin du stage, le nouveau portail était en production, avec les premiers partenaires qui y soumettaient déjà des données réelles.",
+        intro: "Assureur digital B2B2C français, leader européen de l'assurance embarquée, présent dans 32 pays.",
+        highlights: [
+          "Conception et développement d'un nouveau portail partenaires from scratch : frontend React/TypeScript, backend-for-frontend C#/.NET, connexion via Auth0.",
+          "Construit surtout en mob programming avec deux ingénieurs seniors - trois claviers, un seul écran.",
+          "Campagne de tests de charge avec Locust sur l'API partenaires, et rédaction de l'ADR sur le modèle de droits d'accès.",
+          "Mis en production avant la fin du stage, avec les premiers partenaires qui y envoyaient déjà de vraies données.",
+        ],
       },
       {
         company: "Ampère (Renault Group)",
         role: "Data Engineer",
         location: "Aubevoye, France",
         period: "Avr.-août 2025",
-        summary:
-          "Ampère est la filiale 100 % électrique et software du Groupe Renault, créée en 2023 pour porter la transition du groupe vers une mobilité durable. Au sein de l'équipe ingénierie confort thermique, qui ne disposait d'aucun spécialiste data sur site, j'ai scrapé et consolidé des avis clients sur les véhicules électriques depuis des forums automobiles dans une dizaine de pays, pour compenser le manque de retours internes en dehors de la France et de l'Allemagne. J'ai ensuite construit un pipeline de classification NLP en Python (embeddings CamemBERT) pour repérer automatiquement les commentaires liés au confort thermique, en itérant sur des problèmes de surapprentissage et de déséquilibre des classes jusqu'à atteindre un F1-score de 0,92, puis prototypé des tableaux de bord Spotfire pour rendre ces résultats exploitables par des ingénieurs non techniques.",
+        intro: "Filiale 100 % électrique et software du Groupe Renault, créée en 2023.",
+        highlights: [
+          "Scraping et consolidation d'avis clients sur les véhicules électriques depuis des forums dans une dizaine de pays, pour combler le manque de données internes.",
+          "Pipeline NLP (CamemBERT) pour repérer automatiquement les commentaires sur le confort thermique, du surapprentissage jusqu'à un F1-score de 0,92.",
+          "Prototypage de tableaux de bord Spotfire pour que les ingénieurs non techniques puissent explorer les résultats eux-mêmes.",
+        ],
       },
       {
         company: "Axibio",
         role: "Assistant ingénieur IoT",
         location: "Puteaux, France",
         period: "Janv. 2024",
-        summary:
-          "Axibio est une startup française de biotechnologie environnementale qui conçoit et exploite des points de collecte intelligents pour les biodéchets, utilisés par des restaurateurs et des collectivités. En tant qu'assistant ingénieur IoT, j'ai testé et préparé le matériel (capteurs, servomoteurs, boîtiers de contrôle d'accès) utilisé lors des installations, participé à la mise à jour d'une base de données partenaires, et pris part à une tournée de maintenance de trois jours sur le terrain.",
+        intro: "Startup française de cleantech qui conçoit des points de collecte intelligents pour les biodéchets.",
+        highlights: [
+          "Tests et câblage du matériel IoT (capteurs, servomoteurs, contrôle d'accès) installé dans chaque borne.",
+          "Trois jours sur le terrain avec l'équipe opérations pour retaper des bornes partout en France.",
+        ],
       },
       {
         company: "Exclusive Networks",
         role: "Stagiaire support cybersécurité",
         location: "Boulogne-Billancourt, France",
         period: "Déc. 2022-févr. 2023",
-        summary:
-          "Exclusive Networks est un distributeur mondial de solutions de cybersécurité, qui met en relation des éditeurs comme Fortinet ou Palo Alto Networks avec des revendeurs à travers le monde. En immersion dans l'équipe avant-vente et support technique, j'ai découvert les fondamentaux réseau et le cycle de vie d'une cyberattaque, et obtenu les trois premières certifications NSE de Fortinet.",
+        intro: "Distributeur mondial de cybersécurité, entre des éditeurs comme Fortinet et des revendeurs partout dans le monde.",
+        highlights: [
+          "Immersion dans l'équipe avant-vente et support pour apprendre les bases réseau et la logique d'une cyberattaque.",
+          "Obtention au passage des trois premières certifications NSE de Fortinet.",
+        ],
       },
     ],
     cvUrl: "/cv-geoffroy-boccon-liaudet.pdf",
