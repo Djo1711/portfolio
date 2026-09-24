@@ -34,7 +34,7 @@ export interface ProjectContent {
   angle: string;
   liveUrl: string;
   githubUrl: string | null;
-  image?: string;
+  logo?: string;
 }
 
 export interface ProjectsContent {

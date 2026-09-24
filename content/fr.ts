@@ -25,7 +25,7 @@ export const fr: SiteContent = {
   about: {
     heading: "À propos",
     body:
-      "Ingénieur logiciel full stack, diplômé du Master Data & AI de l'ECE Paris (2021-2026), avec une expérience en production chez Wakam et Renault Group. J'aime prendre en charge un problème de bout en bout, des choix d'architecture jusqu'à l'infrastructure qui fait tourner le tout. En dehors du travail client, je développe et j'opère mes propres projets en solo, en production, sur mes propres serveurs.",
+      "J'aime prendre un problème du premier croquis jusqu'à la prod : les choix d'architecture, le code qui va avec, et l'infrastructure qui le fait tourner. Ingénieur logiciel full stack formé à l'ECE Paris (Master Data & AI), avec une expérience en production chez Wakam et Renault Group. En dehors du travail client, je développe et j'opère mes propres projets en solo, jusqu'au serveur qui les héberge.",
   },
   projects: {
     heading: "Projets",
@@ -42,7 +42,7 @@ export const fr: SiteContent = {
           "En prod, utilisé par un vrai club - construit dans le cadre de mon rôle de capitaine d'équipe et membre du bureau.",
         liveUrl: "https://gvvb.fr",
         githubUrl: null,
-        image: "/projects/gvvb.webp",
+        logo: "/projects/logos/gvvb-logo.png",
       },
       {
         id: "metron-pricing",
@@ -54,7 +54,7 @@ export const fr: SiteContent = {
         angle: "Le projet le plus technique - modélisation financière et produit réel, bonne preuve de profondeur.",
         liveUrl: "https://metron-pricing.fr",
         githubUrl: null,
-        image: "/projects/metron-pricing.png",
+        logo: "/projects/logos/metron-pricing-logo.png",
       },
       {
         id: "rubiks-clock",
@@ -66,7 +66,7 @@ export const fr: SiteContent = {
         angle: "Un projet ludique - montre la diversité et le plaisir de coder en dehors du travail client.",
         liveUrl: "https://rubiksclock.fr",
         githubUrl: null,
-        image: "/projects/rubiks-clock.png",
+        logo: "/projects/logos/rubiks-clock-logo.png",
       },
       {
         id: "soiree-popcorn",
@@ -78,7 +78,7 @@ export const fr: SiteContent = {
         angle: "Un projet social/UX - montre le sens produit, pas seulement l'ingénierie.",
         liveUrl: "https://soireepopcorn.fr",
         githubUrl: null,
-        image: "/projects/soiree-popcorn.png",
+        logo: "/projects/logos/soiree-popcorn-logo.svg",
       },
     ],
   },

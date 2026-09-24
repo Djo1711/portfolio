@@ -25,7 +25,7 @@ export const en: SiteContent = {
   about: {
     heading: "About",
     body:
-      "I'm a Full Stack Software Engineer, MSc in Data & AI from ECE Paris (2021-2026), with production experience at Wakam and Renault Group. I like owning problems end-to-end, from architecture decisions down to the infrastructure that keeps things running. Outside of client work, I ship and operate my own projects solo, in production, on my own servers.",
+      "I like taking a problem from first sketch to production: the architecture calls, the code that follows, and the infrastructure that keeps it running. Full stack engineer trained at ECE Paris (MSc Data & AI), with production experience at Wakam and Renault Group. Outside of client work, I ship and operate my own projects solo, down to the server they run on.",
   },
   projects: {
     heading: "Projects",
@@ -41,7 +41,7 @@ export const en: SiteContent = {
         angle: "In production, used by a real club - built in my role as team captain and board member.",
         liveUrl: "https://gvvb.fr",
         githubUrl: null,
-        image: "/projects/gvvb.webp",
+        logo: "/projects/logos/gvvb-logo.png",
       },
       {
         id: "metron-pricing",
@@ -53,7 +53,7 @@ export const en: SiteContent = {
         angle: "The most technical project - financial modeling meets a real product, a good showcase of depth.",
         liveUrl: "https://metron-pricing.fr",
         githubUrl: null,
-        image: "/projects/metron-pricing.png",
+        logo: "/projects/logos/metron-pricing-logo.png",
       },
       {
         id: "rubiks-clock",
@@ -65,7 +65,7 @@ export const en: SiteContent = {
         angle: "A playful project - shows range and that I enjoy coding beyond client work.",
         liveUrl: "https://rubiksclock.fr",
         githubUrl: null,
-        image: "/projects/rubiks-clock.png",
+        logo: "/projects/logos/rubiks-clock-logo.png",
       },
       {
         id: "soiree-popcorn",
@@ -77,7 +77,7 @@ export const en: SiteContent = {
         angle: "A social/UX-driven project - shows product sense, not just engineering.",
         liveUrl: "https://soireepopcorn.fr",
         githubUrl: null,
-        image: "/projects/soiree-popcorn.png",
+        logo: "/projects/logos/soiree-popcorn-logo.svg",
       },
     ],
   },

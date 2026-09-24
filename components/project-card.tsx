@@ -5,17 +5,19 @@ import { ProjectIllustration } from "./project-illustration";
 export function ProjectCard({ project }: { project: ProjectContent }) {
   return (
     <article className="overflow-hidden rounded-2xl border border-white/10 bg-white/5 backdrop-blur-lg">
-      <div className="relative aspect-[16/10] w-full overflow-hidden border-b border-white/10 bg-bg-deep">
-        {project.image ? (
-          <Image
-            src={project.image}
-            alt={`${project.name} screenshot`}
-            fill
-            sizes="(min-width: 640px) 50vw, 100vw"
-            className="object-cover"
-          />
+      <div className="relative flex aspect-[16/10] w-full items-center justify-center overflow-hidden border-b border-white/10 bg-gradient-to-br from-white/[0.06] to-transparent">
+        {project.logo ? (
+          <div className="relative h-2/3 w-2/3">
+            <Image
+              src={project.logo}
+              alt={`${project.name} logo`}
+              fill
+              sizes="(min-width: 640px) 25vw, 40vw"
+              className="object-contain"
+            />
+          </div>
         ) : (
-          <div className="h-full w-full opacity-60">
+          <div className="absolute inset-0 opacity-60">
             <ProjectIllustration id={project.id} />
           </div>
         )}
