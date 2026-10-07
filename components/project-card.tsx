@@ -37,14 +37,16 @@ export function ProjectCard({ project }: { project: ProjectContent }) {
         </div>
         <p className="mt-4 text-sm italic text-accent-pink/90">{project.angle}</p>
         <div className="mt-5 flex gap-3 text-sm">
-          <a
-            href={project.liveUrl}
-            target="_blank"
-            rel="noreferrer"
-            className="rounded-full bg-white/10 px-3 py-1.5 text-white transition-colors hover:bg-white/20"
-          >
-            Live
-          </a>
+          {project.liveUrl && (
+            <a
+              href={project.liveUrl}
+              target="_blank"
+              rel="noreferrer"
+              className="rounded-full bg-white/10 px-3 py-1.5 text-white transition-colors hover:bg-white/20"
+            >
+              Live
+            </a>
+          )}
           {project.githubUrl && (
             <a
               href={project.githubUrl}

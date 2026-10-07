@@ -32,7 +32,7 @@ export interface ProjectContent {
   problem: string;
   stack: string[];
   angle: string;
-  liveUrl: string;
+  liveUrl: string | null;
   githubUrl: string | null;
   logo?: string;
 }

@@ -11,8 +11,8 @@ export const en: SiteContent = {
   },
   hero: {
     name: "Geoffroy Boccon-Liaudet",
-    title: "Software Engineer - Full Stack",
-    tagline: "I build products end-to-end - and the infrastructure that runs them.",
+    title: "Data & AI Engineer",
+    tagline: "Freshly graduated engineer (Data & AI) - this portfolio walks you through my projects and my skills.",
     githubUrl: "https://github.com/Djo1711",
     githubLabel: "GitHub",
     linkedinUrl: "https://www.linkedin.com/in/geoffroy-boccon-liaudet",
@@ -25,20 +25,20 @@ export const en: SiteContent = {
   about: {
     heading: "About",
     body:
-      "I like taking a problem from first sketch to production: the architecture calls, the code that follows, and the infrastructure that keeps it running. Full stack engineer trained at ECE Paris (MSc Data & AI), with production experience at Wakam and Renault Group. Outside of client work, I ship and operate my own projects solo, down to the server they run on.",
+      "I just finished my engineering degree at ECE Paris (MSc Data & AI). I cut my teeth on full stack dev (Wakam, Renault Group), but these days it's data and AI that really grab me, ideally at a consulting firm or a smaller company where you get to touch a bit of everything. Outside of client work, I build and host my own projects, down to the server they run on, mostly out of curiosity.",
   },
   projects: {
     heading: "Projects",
-    intro: "Four projects I designed, built and operate solo, in production.",
+    intro: "A few personal projects I build and host myself, plus some group projects from school.",
     items: [
       {
         id: "gvvb",
         name: "GVVB",
         domain: "gvvb.fr",
         problem:
-          "Garches Vaucresson Volley-Ball needed a way to manage member registrations, match results and club news, previously scattered across paper forms and a Facebook page.",
+          "The volleyball club's old site was outdated, badly organized and confusing. I volunteered to rebuild it from scratch, design to deployment.",
         stack: ["Next.js", "React"],
-        angle: "In production, used by a real club - built in my role as team captain and board member.",
+        angle: "I keep it updated all season long, results, photos, news, like the club's own little blog.",
         liveUrl: "https://gvvb.fr",
         githubUrl: null,
         logo: "/projects/logos/gvvb-logo.png",
@@ -48,9 +48,9 @@ export const en: SiteContent = {
         name: "Metron-pricing",
         domain: "metron-pricing.fr",
         problem:
-          "Pricing and arbitrage detection on structured financial products is opaque to non-specialists - I built a tool that values them and flags mispricing, with a teaching module to explain the models.",
+          "My graduation project, built with a team of six. Most of the group majored in finance and worked on the pricing and arbitrage models, I handled the site, front and back.",
         stack: ["FastAPI", "React", "Supabase", "QuantLib", "yfinance"],
-        angle: "The most technical project - financial modeling meets a real product, a good showcase of depth.",
+        angle: "The most technical project of the bunch, and my first real taste of working with people who don't code.",
         liveUrl: "https://metron-pricing.fr",
         githubUrl: null,
         logo: "/projects/logos/metron-pricing-logo.png",
@@ -60,9 +60,9 @@ export const en: SiteContent = {
         name: "Rubik's Clock",
         domain: "rubiksclock.fr",
         problem:
-          "Speedcubers need a precise, distraction-free timer for the Rubik's Clock event - generic timers don't fit its specific inspection/timing rules.",
+          "I learned to solve the Rubik's Clock on YouTube. Once I had the method down I wanted to go fast, but beginner technique meant bad times. I fell down the speedcubing rabbit hole, algorithms, phases, techniques, and wanted a real timer for myself. So I built one.",
         stack: ["Next.js"],
-        angle: "A playful project - shows range and that I enjoy coding beyond client work.",
+        angle: "A timer built for me, with the completion algorithms always at hand.",
         liveUrl: "https://rubiksclock.fr",
         githubUrl: null,
         logo: "/projects/logos/rubiks-clock-logo.png",
@@ -72,9 +72,9 @@ export const en: SiteContent = {
         name: "Soirée Popcorn",
         domain: "soireepopcorn.fr",
         problem:
-          "Picking a movie as a group always turns into a 20-minute argument - this app lets 2-8 people swipe on films Tinder-style until the group gets a match.",
+          "Picking a movie as a family is always the same struggle. The Tinder-style swipe idea was already floating around school and social media, I made it mine to practice, and to try out Claude's SuperPowers plugin along the way.",
         stack: ["Next.js"],
-        angle: "A social/UX-driven project - shows product sense, not just engineering.",
+        angle: "A simple project on the data side, more about testing a new tool than impressing anyone.",
         liveUrl: "https://soireepopcorn.fr",
         githubUrl: null,
         logo: "/projects/logos/soiree-popcorn-logo.svg",
@@ -84,21 +84,21 @@ export const en: SiteContent = {
   infra: {
     heading: "Self-hosted infrastructure",
     body:
-      "In early 2026 I migrated all four projects off Vercel onto a self-managed Hetzner VPS. I run them with Docker and Coolify behind a Traefik reverse proxy, with DNS and edge protection through Cloudflare, provisioning, deploying, monitoring and operating everything solo, for four production apps. This portfolio itself runs on the same setup.",
+      "I was running everything for free on Vercel, until curiosity won: I wanted my own domain names. With Claude by my side, I built my own infra, Cloudflare, Traefik, Docker, Coolify, on a Hetzner VPS. I provision, deploy and monitor it all solo, and this portfolio runs on the same stack.",
   },
   skills: {
     heading: "Skills",
     groups: [
+      {
+        category: "Data & AI",
+        items: ["Prefect", "pandas", "scikit-learn", "Power BI", "Spotfire", "Claude Code", "Cursor", "Dust"],
+      },
       { category: "Frontend", items: ["React", "Next.js", "TypeScript", "Tailwind", "shadcn/ui", "HTML/CSS"] },
       { category: "Backend", items: ["C#/.NET", "Python", "FastAPI", "SQL/NoSQL", "PostgreSQL", "Snowflake"] },
       { category: "Testing", items: ["Vitest", "React Testing Library", "pytest", "xUnit", "SonarCloud"] },
       {
         category: "Cloud/DevOps",
         items: ["Azure", "GCP", "Terraform", "Docker", "GitHub Actions", "Datadog", "Auth0"],
-      },
-      {
-        category: "Data & AI",
-        items: ["Prefect", "pandas", "scikit-learn", "Power BI", "Spotfire", "Claude Code", "Cursor", "Dust"],
       },
     ],
   },
@@ -159,7 +159,7 @@ export const en: SiteContent = {
   },
   contact: {
     heading: "Contact",
-    body: "Open to Software Engineer roles - let's talk.",
+    body: "Open to data / AI roles, in consulting or at a smaller company. Come say hi.",
     email: "gbliaudet@gmail.com",
     copyLabel: "Copy email",
     copiedLabel: "Copied!",

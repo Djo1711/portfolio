@@ -11,8 +11,8 @@ export const fr: SiteContent = {
   },
   hero: {
     name: "Geoffroy Boccon-Liaudet",
-    title: "Ingénieur logiciel - Full Stack",
-    tagline: "Je construis des produits de bout en bout - et l'infrastructure qui les fait tourner.",
+    title: "Ingénieur Data & IA",
+    tagline: "Jeune diplômé en ingénierie (Data & IA) - ce portfolio vous présente mes projets et mes compétences.",
     githubUrl: "https://github.com/Djo1711",
     githubLabel: "GitHub",
     linkedinUrl: "https://www.linkedin.com/in/geoffroy-boccon-liaudet",
@@ -25,21 +25,21 @@ export const fr: SiteContent = {
   about: {
     heading: "À propos",
     body:
-      "J'aime prendre un problème du premier croquis jusqu'à la prod : les choix d'architecture, le code qui va avec, et l'infrastructure qui le fait tourner. Ingénieur logiciel full stack formé à l'ECE Paris (Master Data & AI), avec une expérience en production chez Wakam et Renault Group. En dehors du travail client, je développe et j'opère mes propres projets en solo, jusqu'au serveur qui les héberge.",
+      "Je viens de terminer mon diplôme d'ingénieur à l'ECE Paris (Master Data & AI). J'ai fait mes armes en full stack (Wakam, Renault Group), mais c'est la data et l'IA qui m'intéressent vraiment aujourd'hui, idéalement en conseil ou dans une PME où on touche un peu à tout. En dehors des missions, je code et j'héberge mes propres projets, jusqu'au serveur qui les fait tourner, par curiosité plus que par nécessité.",
   },
   projects: {
     heading: "Projets",
-    intro: "Quatre projets que j'ai conçus, développés et que j'opère seul, en production.",
+    intro: "Quelques projets perso que je code et j'héberge moi-même, et des projets de groupe faits pendant mes études.",
     items: [
       {
         id: "gvvb",
         name: "GVVB",
         domain: "gvvb.fr",
         problem:
-          "Le club de volley Garches Vaucresson avait besoin de gérer les inscriptions, les résultats et les actus du club, auparavant éparpillés entre formulaires papier et page Facebook.",
+          "L'ancien site du club de volley Garches Vaucresson était vieux, mal fichu et pas clair. Je me suis porté volontaire pour tout refaire, du design au déploiement.",
         stack: ["Next.js", "React"],
         angle:
-          "En prod, utilisé par un vrai club - construit dans le cadre de mon rôle de capitaine d'équipe et membre du bureau.",
+          "Je le garde à jour toute la saison, résultats, photos, actus, un peu comme le blog du club.",
         liveUrl: "https://gvvb.fr",
         githubUrl: null,
         logo: "/projects/logos/gvvb-logo.png",
@@ -49,9 +49,9 @@ export const fr: SiteContent = {
         name: "Metron-pricing",
         domain: "metron-pricing.fr",
         problem:
-          "La valorisation et la détection d'arbitrage sur les produits structurés restent opaques pour les non-spécialistes - j'ai construit un outil qui les valorise et repère les écarts de prix, avec un module pédagogique pour expliquer les modèles.",
+          "Mon projet de fin d'études, fait à 6. La plupart de l'équipe était en finance et bossait sur les modèles de pricing et d'arbitrage, moi je me suis occupé du site, front et back.",
         stack: ["FastAPI", "React", "Supabase", "QuantLib", "yfinance"],
-        angle: "Le projet le plus technique - modélisation financière et produit réel, bonne preuve de profondeur.",
+        angle: "Le projet le plus technique de la bande, et ma première vraie expérience de travail avec des gens qui ne codent pas.",
         liveUrl: "https://metron-pricing.fr",
         githubUrl: null,
         logo: "/projects/logos/metron-pricing-logo.png",
@@ -61,9 +61,9 @@ export const fr: SiteContent = {
         name: "Rubik's Clock",
         domain: "rubiksclock.fr",
         problem:
-          "Les speedcubeurs ont besoin d'un chronomètre précis et sans distraction pour l'épreuve Rubik's Clock - les chronomètres génériques ne collent pas à ses règles d'inspection/chronométrage.",
+          "J'ai appris à résoudre le Rubik's Clock sur YouTube. Une fois la méthode en poche, j'ai voulu aller vite, mais avec une technique de débutant les chronos étaient mauvais. Je me suis plongé dans le speedcubing, algos, phases, techniques, et j'ai voulu me chronométrer sérieusement. D'où l'idée de ce site.",
         stack: ["Next.js"],
-        angle: "Un projet ludique - montre la diversité et le plaisir de coder en dehors du travail client.",
+        angle: "Un chrono fait pour moi, avec les algos de complétion toujours sous la main.",
         liveUrl: "https://rubiksclock.fr",
         githubUrl: null,
         logo: "/projects/logos/rubiks-clock-logo.png",
@@ -73,9 +73,9 @@ export const fr: SiteContent = {
         name: "Soirée Popcorn",
         domain: "soireepopcorn.fr",
         problem:
-          "Choisir un film à plusieurs se transforme toujours en 20 minutes de débat - cette appli permet à 2 à 8 personnes de swiper les films façon Tinder jusqu'à ce que le groupe trouve un match.",
+          "Choisir un film en famille, c'est toujours la même galère. L'idée de swiper façon Tinder trainait déjà à l'école et sur les réseaux, je me la suis appropriée pour m'entraîner, et découvrir au passage le plugin SuperPowers de Claude.",
         stack: ["Next.js"],
-        angle: "Un projet social/UX - montre le sens produit, pas seulement l'ingénierie.",
+        angle: "Un projet simple côté data, mais surtout l'occasion de tester un nouvel outil plutôt que d'impressionner qui que ce soit.",
         liveUrl: "https://soireepopcorn.fr",
         githubUrl: null,
         logo: "/projects/logos/soiree-popcorn-logo.svg",
@@ -85,21 +85,21 @@ export const fr: SiteContent = {
   infra: {
     heading: "Infrastructure self-hosted",
     body:
-      "Début 2026, j'ai migré mes quatre projets de Vercel vers un VPS Hetzner auto-géré. Je les fais tourner avec Docker et Coolify derrière un reverse proxy Traefik, avec le DNS et la protection en périphérie via Cloudflare, je provisionne, déploie, surveille et opère le tout en solo, pour quatre applications en production. Ce portfolio tourne lui-même sur la même infrastructure.",
+      "Je faisais tourner tout ça gratuitement sur Vercel, jusqu'à ce que la curiosité prenne le dessus : je voulais mes propres noms de domaine. Avec Claude à mes côtés, j'ai monté mon infra moi-même, Cloudflare, Traefik, Docker, Coolify, sur un VPS Hetzner. Je provisionne, déploie et surveille tout ça en solo, et ce portfolio tourne sur la même stack.",
   },
   skills: {
     heading: "Compétences",
     groups: [
+      {
+        category: "Data & IA",
+        items: ["Prefect", "pandas", "scikit-learn", "Power BI", "Spotfire", "Claude Code", "Cursor", "Dust"],
+      },
       { category: "Frontend", items: ["React", "Next.js", "TypeScript", "Tailwind", "shadcn/ui", "HTML/CSS"] },
       { category: "Backend", items: ["C#/.NET", "Python", "FastAPI", "SQL/NoSQL", "PostgreSQL", "Snowflake"] },
       { category: "Tests", items: ["Vitest", "React Testing Library", "pytest", "xUnit", "SonarCloud"] },
       {
         category: "Cloud/DevOps",
         items: ["Azure", "GCP", "Terraform", "Docker", "GitHub Actions", "Datadog", "Auth0"],
-      },
-      {
-        category: "Data & IA",
-        items: ["Prefect", "pandas", "scikit-learn", "Power BI", "Spotfire", "Claude Code", "Cursor", "Dust"],
       },
     ],
   },
@@ -159,7 +159,7 @@ export const fr: SiteContent = {
   },
   contact: {
     heading: "Contact",
-    body: "Ouvert aux opportunités d'ingénieur logiciel - discutons.",
+    body: "Ouvert aux opportunités en data / IA, en conseil ou en PME. Venez discuter.",
     email: "gbliaudet@gmail.com",
     copyLabel: "Copier l'e-mail",
     copiedLabel: "Copié !",

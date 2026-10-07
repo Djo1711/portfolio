@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "Geoffroy Boccon-Liaudet - Software Engineer, Full Stack";
+export const alt = "Geoffroy Boccon-Liaudet - Data & AI Engineer";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -85,7 +85,7 @@ export default async function OpengraphImage() {
               textAlign: "center",
             }}
           >
-            Software Engineer - Full Stack
+            Data & AI Engineer
           </div>
         </div>
       </div>
