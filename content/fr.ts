@@ -25,7 +25,7 @@ export const fr: SiteContent = {
   about: {
     heading: "À propos",
     body:
-      "Fraîchement diplômé de l'ECE Paris, majeure Data & IA. J'ai fait mes premières armes chez Wakam, en développement full stack, puis chez Renault Group, en data engineering. Je suis convaincu que le code à la main a de moins en moins d'avenir, l'IA en automatise déjà une bonne partie, et que ce qui compte vraiment, c'est de savoir faire les bons choix : comprendre la donnée, l'architecture, le produit. C'est ce qui m'oriente aujourd'hui vers un poste en data ou en IA, un secteur porteur. En dehors des missions, je code et j'héberge mes propres projets, jusqu'au serveur qui les fait tourner, par curiosité plus que par nécessité.",
+      "Fraîchement diplômé de l'ECE Paris, majeure Data & IA. J'ai fait mes premières armes chez Renault Group, en data engineering, puis chez Wakam, en développement full stack. Je suis convaincu que le code à la main a de moins en moins d'avenir, l'IA en automatise déjà une bonne partie, et que ce qui compte vraiment, c'est de savoir faire les bons choix : comprendre la donnée, l'architecture, le produit. C'est ce qui m'oriente aujourd'hui vers un poste en data ou en IA, un secteur porteur. En dehors des missions, je code et j'héberge mes propres projets, jusqu'au serveur qui les fait tourner, par curiosité plus que par nécessité.",
   },
   projects: {
     heading: "Projets",
