@@ -25,7 +25,7 @@ export const en: SiteContent = {
   about: {
     heading: "About",
     body:
-      "I just finished my engineering degree at ECE Paris (MSc Data & AI). I cut my teeth on full stack dev (Wakam, Renault Group), but these days it's data and AI that really grab me, ideally at a consulting firm or a smaller company where you get to touch a bit of everything. Outside of client work, I build and host my own projects, down to the server they run on, mostly out of curiosity.",
+      "Fresh out of ECE Paris, Data & AI track. I got my first experience at Wakam, doing full stack development, then at Renault Group, working as a data engineer. A conversation with a family friend who's been in the industry for years got me thinking: hand-coding has less and less of a future, AI already does a good chunk of that work. What's left is knowing how to make the right calls, understanding the data, the architecture, the product. Today I'm looking for a role in data or AI, a sector with real staying power. Outside of client work, I build and host my own projects, down to the server they run on, mostly out of curiosity.",
   },
   projects: {
     heading: "Projects",
@@ -159,7 +159,7 @@ export const en: SiteContent = {
   },
   contact: {
     heading: "Contact",
-    body: "Open to data / AI roles, in consulting or at a smaller company. Come say hi.",
+    body: "Open to data / AI roles. Come say hi.",
     email: "gbliaudet@gmail.com",
     copyLabel: "Copy email",
     copiedLabel: "Copied!",

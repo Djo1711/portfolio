@@ -25,7 +25,7 @@ export const fr: SiteContent = {
   about: {
     heading: "À propos",
     body:
-      "Je viens de terminer mon diplôme d'ingénieur à l'ECE Paris (Master Data & AI). J'ai fait mes armes en full stack (Wakam, Renault Group), mais c'est la data et l'IA qui m'intéressent vraiment aujourd'hui, idéalement en conseil ou dans une PME où on touche un peu à tout. En dehors des missions, je code et j'héberge mes propres projets, jusqu'au serveur qui les fait tourner, par curiosité plus que par nécessité.",
+      "Fraîchement diplômé de l'ECE Paris, majeure Data & IA. J'ai eu mes premières expériences chez Wakam, où j'ai fait du développement full stack, et chez Renault Group, où j'ai travaillé comme data engineer. Une discussion avec un ami de mon père, dans le métier depuis longtemps, m'a bien fait réfléchir : coder à la main a de moins en moins d'avenir, l'IA en fait déjà une bonne partie. Ce qui reste, c'est de savoir faire les bons choix, comprendre la donnée, l'architecture, le produit. Aujourd'hui je cherche un poste dans la data ou l'IA, un secteur porteur qui a clairement de l'avenir. En dehors des missions, je code et j'héberge mes propres projets, jusqu'au serveur qui les fait tourner, par curiosité plus que par nécessité.",
   },
   projects: {
     heading: "Projets",
@@ -159,7 +159,7 @@ export const fr: SiteContent = {
   },
   contact: {
     heading: "Contact",
-    body: "Ouvert aux opportunités en data / IA, en conseil ou en PME. Venez discuter.",
+    body: "Ouvert aux opportunités en data / IA. Venez discuter.",
     email: "gbliaudet@gmail.com",
     copyLabel: "Copier l'e-mail",
     copiedLabel: "Copié !",

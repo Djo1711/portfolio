@@ -4,7 +4,7 @@ import { ProjectIllustration } from "./project-illustration";
 
 export function ProjectCard({ project }: { project: ProjectContent }) {
   return (
-    <article className="overflow-hidden rounded-2xl border border-white/10 bg-white/5 backdrop-blur-lg">
+    <article className="flex h-full flex-col overflow-hidden rounded-2xl border border-white/10 bg-white/5 backdrop-blur-lg">
       <div className="relative flex aspect-[16/10] w-full items-center justify-center overflow-hidden border-b border-white/10 bg-gradient-to-br from-white/[0.06] to-transparent">
         {project.logo ? (
           <div className="relative h-2/3 w-2/3">
@@ -22,7 +22,7 @@ export function ProjectCard({ project }: { project: ProjectContent }) {
           </div>
         )}
       </div>
-      <div className="p-6">
+      <div className="flex flex-1 flex-col p-6">
         <div className="flex items-baseline justify-between gap-2">
           <h3 className="font-display text-lg font-semibold text-white">{project.name}</h3>
           <span className="font-mono text-xs text-white/50">{project.domain}</span>
@@ -36,7 +36,7 @@ export function ProjectCard({ project }: { project: ProjectContent }) {
           ))}
         </div>
         <p className="mt-4 text-sm italic text-accent-pink/90">{project.angle}</p>
-        <div className="mt-5 flex gap-3 text-sm">
+        <div className="mt-5 flex flex-1 items-end gap-3 text-sm">
           {project.liveUrl && (
             <a
               href={project.liveUrl}
