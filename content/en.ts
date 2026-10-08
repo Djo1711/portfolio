@@ -25,7 +25,7 @@ export const en: SiteContent = {
   about: {
     heading: "About",
     body:
-      "Fresh out of ECE Paris, Data & AI track. I got my first experience at Wakam, doing full stack development, then at Renault Group, working as a data engineer. A conversation with a family friend who's been in the industry for years got me thinking: hand-coding has less and less of a future, AI already does a good chunk of that work. What's left is knowing how to make the right calls, understanding the data, the architecture, the product. Today I'm looking for a role in data or AI, a sector with real staying power. Outside of client work, I build and host my own projects, down to the server they run on, mostly out of curiosity.",
+      "Fresh out of ECE Paris, Data & AI track. I got my start at Wakam, in full stack development, then at Renault Group, in data engineering. I'm convinced hand-coding has less and less of a future, AI already automates a good share of it, and what really matters is knowing how to make the right calls: understanding the data, the architecture, the product. That's what's drawing me toward a role in data or AI, a sector with real staying power. Outside of client work, I build and host my own projects, down to the server they run on, mostly out of curiosity.",
   },
   projects: {
     heading: "Projects",
