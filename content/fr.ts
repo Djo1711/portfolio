@@ -89,7 +89,7 @@ export const fr: SiteContent = {
         stack: ["PyTorch Geometric", "FastAPI", "Streamlit", "GeoPandas"],
         angle: "Mon premier vrai projet de ML : un Graph Attention Network entraîné pour recommander des lieux selon le contexte de l'utilisateur.",
         liveUrl: null,
-        githubUrl: "https://github.com/VincentHascoat/travelai",
+        githubUrl: "https://github.com/Djo1711/travelai",
       },
       {
         id: "semantic-analysis",
