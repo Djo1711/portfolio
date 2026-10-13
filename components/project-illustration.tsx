@@ -47,6 +47,45 @@ const PATTERNS: Record<string, ReactNode> = {
       ))}
     </svg>
   ),
+  travelai: (
+    <svg viewBox="0 0 200 120" className="h-full w-full" preserveAspectRatio="xMidYMid slice">
+      {[
+        [30, 90, 70, 50],
+        [70, 50, 120, 70],
+        [120, 70, 170, 30],
+        [70, 50, 100, 20],
+        [30, 90, 60, 105],
+      ].map(([x1, y1, x2, y2], i) => (
+        <line key={i} x1={x1} y1={y1} x2={x2} y2={y2} stroke="currentColor" strokeWidth="1.5" />
+      ))}
+      {[
+        [30, 90],
+        [70, 50],
+        [120, 70],
+        [170, 30],
+        [100, 20],
+        [60, 105],
+      ].map(([cx, cy], i) => (
+        <circle key={i} cx={cx} cy={cy} r="5" fill="currentColor" opacity={i === 0 || i === 3 ? 0.9 : 0.5} />
+      ))}
+    </svg>
+  ),
+  "semantic-analysis": (
+    <svg viewBox="0 0 200 120" className="h-full w-full" preserveAspectRatio="xMidYMid slice">
+      <circle cx="100" cy="60" r="38" fill="none" stroke="currentColor" strokeWidth="1.5" />
+      {[
+        [55, 38],
+        [145, 35],
+        [48, 88],
+        [152, 92],
+        [100, 15],
+        [175, 62],
+        [25, 58],
+      ].map(([cx, cy], i) => (
+        <circle key={i} cx={cx} cy={cy} r="4" fill="currentColor" opacity={i % 2 === 0 ? 0.8 : 0.4} />
+      ))}
+    </svg>
+  ),
 };
 
 export function ProjectIllustration({ id }: { id: string }) {

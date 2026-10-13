@@ -79,6 +79,28 @@ export const en: SiteContent = {
         githubUrl: null,
         logo: "/projects/logos/soiree-popcorn-logo.svg",
       },
+      {
+        id: "travelai",
+        name: "TravelAI",
+        domain: "github.com/Djo1711/travelai",
+        problem:
+          "A two-person school project: a trip-itinerary recommender that adapts to budget and time available. My teammate handled the geospatial data (OSM, a graph of places), I built the recommendation model, the API and the interface.",
+        stack: ["PyTorch Geometric", "FastAPI", "Streamlit", "GeoPandas"],
+        angle: "My first real ML project: a Graph Attention Network trained to recommend places based on user context.",
+        liveUrl: null,
+        githubUrl: "https://github.com/VincentHascoat/travelai",
+      },
+      {
+        id: "semantic-analysis",
+        name: "Semantic Analysis",
+        domain: "github.com/Djo1711/semantic-analysis-project-fork",
+        problem:
+          "A group school project: a tool that reads a user's free-text answers and recommends a job profile and key skills. I focused on the semantic engine, SBERT sentence embeddings combined with TF-IDF to score closeness to each competency.",
+        stack: ["Sentence-BERT", "scikit-learn", "Streamlit"],
+        angle: "My first real dive into NLP: comparing free text against a skills database using sentence embeddings.",
+        liveUrl: null,
+        githubUrl: "https://github.com/Djo1711/semantic-analysis-project-fork",
+      },
     ],
   },
   infra: {

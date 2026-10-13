@@ -80,6 +80,28 @@ export const fr: SiteContent = {
         githubUrl: null,
         logo: "/projects/logos/soiree-popcorn-logo.svg",
       },
+      {
+        id: "travelai",
+        name: "TravelAI",
+        domain: "github.com/Djo1711/travelai",
+        problem:
+          "Projet d'école en binôme : un système de recommandation d'itinéraire qui s'adapte au budget et au temps disponible. Mon coéquipier a géré la donnée géospatiale (OSM, graphe des lieux), moi j'ai fait le modèle de recommandation, l'API et l'interface.",
+        stack: ["PyTorch Geometric", "FastAPI", "Streamlit", "GeoPandas"],
+        angle: "Mon premier vrai projet de ML : un Graph Attention Network entraîné pour recommander des lieux selon le contexte de l'utilisateur.",
+        liveUrl: null,
+        githubUrl: "https://github.com/VincentHascoat/travelai",
+      },
+      {
+        id: "semantic-analysis",
+        name: "Semantic Analysis",
+        domain: "github.com/Djo1711/semantic-analysis-project-fork",
+        problem:
+          "Projet d'école en groupe : un outil qui lit les réponses en texte libre d'un utilisateur et lui recommande un métier et ses compétences clés. Je me suis concentré sur le moteur sémantique : des embeddings SBERT combinés à du TF-IDF pour scorer la proximité avec chaque compétence.",
+        stack: ["Sentence-BERT", "scikit-learn", "Streamlit"],
+        angle: "Ma première vraie plongée en NLP : comparer du texte libre à une base de compétences via des embeddings de phrases.",
+        liveUrl: null,
+        githubUrl: "https://github.com/Djo1711/semantic-analysis-project-fork",
+      },
     ],
   },
   infra: {
