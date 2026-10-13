@@ -49,7 +49,7 @@ export const fr: SiteContent = {
         name: "Metron-pricing",
         domain: "metron-pricing.fr",
         problem:
-          "Mon projet de fin d'études, fait à 6. La plupart de l'équipe était en finance et bossait sur les modèles de pricing et d'arbitrage, moi je me suis occupé du site, front et back.",
+          "Mon projet de fin d'études, fait à 6. La plupart de l'équipe était en finance et bossait sur les modèles de pricing et d'arbitrage, je me suis occupé du site, front et back.",
         stack: ["FastAPI", "React", "Supabase", "QuantLib", "yfinance"],
         angle: "Le projet le plus technique de la bande, et ma première vraie expérience de travail avec des gens qui ne codent pas.",
         liveUrl: "https://metron-pricing.fr",
@@ -85,7 +85,7 @@ export const fr: SiteContent = {
         name: "TravelAI",
         domain: "github.com/Djo1711/travelai",
         problem:
-          "Projet d'école en binôme : un système de recommandation d'itinéraire qui s'adapte au budget et au temps disponible. Mon coéquipier a géré la donnée géospatiale (OSM, graphe des lieux), moi j'ai fait le modèle de recommandation, l'API et l'interface.",
+          "Projet d'école en binôme : un système de recommandation d'itinéraire qui s'adapte au budget et au temps disponible. Mon coéquipier a géré la donnée géospatiale (OSM, graphe des lieux), j'ai fait le modèle de recommandation, l'API et l'interface.",
         stack: ["PyTorch Geometric", "FastAPI", "Streamlit", "GeoPandas"],
         angle: "Mon premier vrai projet de ML : un Graph Attention Network entraîné pour recommander des lieux selon le contexte de l'utilisateur.",
         liveUrl: null,
