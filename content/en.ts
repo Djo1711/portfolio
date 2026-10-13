@@ -101,6 +101,17 @@ export const en: SiteContent = {
         liveUrl: null,
         githubUrl: "https://github.com/Djo1711/semantic-analysis-project-fork",
       },
+      {
+        id: "imdb-kafka",
+        name: "IMDB + Kafka",
+        domain: "github.com/Djo1711/imdb-kafka-bigdata",
+        problem:
+          "A group school project: analysis of the IMDB dataset (millions of movies and people), plus a Kafka pipeline that streams Wikipedia edits on popular movies and actors in real time to spot activity spikes.",
+        stack: ["Pandas", "Apache Kafka", "Docker"],
+        angle: "My first real taste of Big Data: handling huge datasets and real-time streams with the same tools used in production.",
+        liveUrl: null,
+        githubUrl: "https://github.com/Djo1711/imdb-kafka-bigdata",
+      },
     ],
   },
   infra: {

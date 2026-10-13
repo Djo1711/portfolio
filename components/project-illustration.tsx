@@ -70,6 +70,17 @@ const PATTERNS: Record<string, ReactNode> = {
       ))}
     </svg>
   ),
+  "imdb-kafka": (
+    <svg viewBox="0 0 200 120" className="h-full w-full" preserveAspectRatio="xMidYMid slice">
+      {[20, 50, 80, 110, 140, 170].map((x, i) => (
+        <rect key={i} x={x - 12} y="20" width="24" height="16" fill="none" stroke="currentColor" strokeWidth="1.5" />
+      ))}
+      <line x1="10" y1="90" x2="190" y2="90" stroke="currentColor" strokeWidth="1.5" />
+      {[30, 70, 110, 150].map((x, i) => (
+        <circle key={i} cx={x} cy="90" r="5" fill="currentColor" opacity={i % 2 === 0 ? 0.8 : 0.5} />
+      ))}
+    </svg>
+  ),
   "semantic-analysis": (
     <svg viewBox="0 0 200 120" className="h-full w-full" preserveAspectRatio="xMidYMid slice">
       <circle cx="100" cy="60" r="38" fill="none" stroke="currentColor" strokeWidth="1.5" />
