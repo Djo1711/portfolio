@@ -5,7 +5,7 @@ export function InfraDiagram() {
   return (
     <svg
       viewBox="0 0 320 160"
-      className="h-full w-full text-accent-cyan/70"
+      className="h-full w-full text-ink-soft"
       role="img"
       aria-label="Cloudflare DNS to Traefik to Docker and Coolify to four applications in production"
     >

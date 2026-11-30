@@ -26,17 +26,17 @@ export function Nav() {
   return (
     <header
       className={`fixed inset-x-0 top-0 z-50 transition-colors duration-300 ${
-        solid ? "border-b border-white/10 bg-bg-void/80 backdrop-blur-md" : "bg-transparent"
+        solid ? "border-b border-line bg-paper" : "bg-transparent"
       }`}
     >
       <nav className="mx-auto flex max-w-5xl items-center justify-between gap-4 px-6 py-4">
-        <a href="#top" className="font-display text-sm font-semibold text-white">
+        <a href="#top" className="font-display text-sm font-semibold text-ink">
           GBL
         </a>
-        <ul className="flex items-center gap-4 overflow-x-auto text-xs text-white/80 sm:gap-6 sm:text-sm">
+        <ul className="flex items-center gap-4 overflow-x-auto text-xs text-ink-faint sm:gap-6 sm:text-sm">
           {SECTIONS.map((section) => (
             <li key={section.id} className="shrink-0">
-              <a href={`#${section.id}`} className="transition-colors hover:text-white">
+              <a href={`#${section.id}`} className="transition-colors hover:text-ink">
                 {content.nav[section.key]}
               </a>
             </li>

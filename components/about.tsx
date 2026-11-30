@@ -9,8 +9,8 @@ export function About() {
   return (
     <section id="about" className="relative mx-auto max-w-3xl px-6 py-24">
       <ScrollReveal>
-        <h2 className="font-display text-2xl font-semibold text-white">{content.about.heading}</h2>
-        <p className="mt-4 text-base leading-relaxed text-white/75">{content.about.body}</p>
+        <h2 className="font-display text-2xl font-semibold text-ink">{content.about.heading}</h2>
+        <p className="mt-4 text-base leading-relaxed text-ink-soft">{content.about.body}</p>
       </ScrollReveal>
     </section>
   );

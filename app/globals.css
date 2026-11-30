@@ -1,15 +1,16 @@
 @import "tailwindcss";
 
 @theme {
-  --color-bg-void: #1a0b2e;
-  --color-bg-purple: #3b0764;
-  --color-bg-deep: #0c1d3e;
-  --color-accent-pink: #f472b6;
-  --color-accent-cyan: #38bdf8;
+  --color-paper: #f6f4ee;
+  --color-paper-raised: #fffdf9;
+  --color-ink: #221f18;
+  --color-ink-soft: #6b6758;
+  --color-ink-faint: #9a9586;
+  --color-line: #dad5c7;
+  --color-line-strong: #c3bca8;
+  --color-accent: #c8503a;
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
   --font-display: var(--font-space-grotesk), var(--font-sans);
-  --animate-blob-drift: blob-drift 18s ease-in-out infinite;
-  --animate-blob-drift-reverse: blob-drift-reverse 22s ease-in-out infinite;
 }
 
 html {
@@ -17,41 +18,15 @@ html {
 }
 
 body {
-  background: linear-gradient(
-    180deg,
-    var(--color-bg-void) 0%,
-    var(--color-bg-purple) 45%,
-    var(--color-bg-deep) 100%
-  );
-  background-attachment: fixed;
-  color: #f5f3ff;
+  background: var(--color-paper);
+  color: var(--color-ink);
 }
 
 a:focus-visible,
 button:focus-visible {
-  outline: 2px solid var(--color-accent-cyan);
+  outline: 2px solid var(--color-accent);
   outline-offset: 3px;
   border-radius: 4px;
-}
-
-@keyframes blob-drift {
-  0%,
-  100% {
-    transform: translate(0, 0) scale(1);
-  }
-  50% {
-    transform: translate(40px, 30px) scale(1.08);
-  }
-}
-
-@keyframes blob-drift-reverse {
-  0%,
-  100% {
-    transform: translate(0, 0) scale(1);
-  }
-  50% {
-    transform: translate(-30px, -40px) scale(1.05);
-  }
 }
 
 @media (prefers-reduced-motion: reduce) {

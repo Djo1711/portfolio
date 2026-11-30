@@ -101,7 +101,7 @@ const PATTERNS: Record<string, ReactNode> = {
 
 export function ProjectIllustration({ id }: { id: string }) {
   return (
-    <div aria-hidden="true" className="text-accent-cyan/40">
+    <div aria-hidden="true" className="text-ink-faint">
       {PATTERNS[id] ?? null}
     </div>
   );

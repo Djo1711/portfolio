@@ -10,10 +10,10 @@ export function SelfHostedInfra() {
   return (
     <section className="relative mx-auto max-w-5xl px-6 py-16">
       <ScrollReveal>
-        <div className="grid gap-8 rounded-3xl border border-white/10 bg-white/5 p-8 backdrop-blur-lg sm:grid-cols-[1.2fr_1fr] sm:items-center">
+        <div className="grid gap-8 rounded-3xl border border-line bg-paper-raised p-8 sm:grid-cols-[1.2fr_1fr] sm:items-center">
           <div>
-            <h2 className="font-display text-2xl font-semibold text-white">{content.infra.heading}</h2>
-            <p className="mt-4 text-sm leading-relaxed text-white/75">{content.infra.body}</p>
+            <h2 className="font-display text-2xl font-semibold text-ink">{content.infra.heading}</h2>
+            <p className="mt-4 text-sm leading-relaxed text-ink-soft">{content.infra.body}</p>
           </div>
           <div className="h-40">
             <InfraDiagram />
