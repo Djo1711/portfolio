@@ -78,7 +78,7 @@ export const fr: SiteContent = {
         angle: "Un projet simple côté data, mais surtout l'occasion de tester un nouvel outil plutôt que d'impressionner qui que ce soit.",
         liveUrl: "https://soireepopcorn.fr",
         githubUrl: null,
-        logo: "/projects/logos/soiree-popcorn-logo.svg",
+        logo: "/projects/logos/soiree-popcorn-logo.png",
       },
       {
         id: "travelai",
@@ -90,6 +90,7 @@ export const fr: SiteContent = {
         angle: "Mon premier vrai projet de ML : un Graph Attention Network entraîné pour recommander des lieux selon le contexte de l'utilisateur.",
         liveUrl: null,
         githubUrl: "https://github.com/Djo1711/travelai",
+        logo: "/projects/logos/travelai-logo.png",
       },
       {
         id: "semantic-analysis",
@@ -101,6 +102,7 @@ export const fr: SiteContent = {
         angle: "Ma première vraie plongée en NLP : comparer du texte libre à une base de compétences via des embeddings de phrases.",
         liveUrl: null,
         githubUrl: "https://github.com/Djo1711/semantic-analysis-project-fork",
+        logo: "/projects/logos/semantic-analysis-logo.png",
       },
       {
         id: "imdb-kafka",
@@ -111,6 +113,7 @@ export const fr: SiteContent = {
         stack: ["Pandas", "Apache Kafka", "Docker"],
         angle: "Ma première incursion dans le vrai Big Data : traiter des gros datasets et du temps réel avec les mêmes outils qu'en prod.",
         liveUrl: null,
+        logo: "/projects/logos/imdb-kafka-logo.png",
         githubUrl: "https://github.com/Djo1711/imdb-kafka-bigdata",
       },
     ],
