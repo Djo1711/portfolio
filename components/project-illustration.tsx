@@ -1,6 +1,19 @@
 import type { ReactNode } from "react";
 
 const PATTERNS: Record<string, ReactNode> = {
+  trouvetontaf: (
+    <svg viewBox="0 0 200 120" className="h-full w-full" preserveAspectRatio="xMidYMid slice">
+      <circle cx="100" cy="30" r="14" fill="none" stroke="currentColor" strokeWidth="1.5" />
+      <circle cx="50" cy="95" r="14" fill="none" stroke="currentColor" strokeWidth="1.5" />
+      <circle cx="150" cy="95" r="14" fill="none" stroke="currentColor" strokeWidth="1.5" />
+      <path d="M91 42 L59 83" fill="none" stroke="currentColor" strokeWidth="1.5" />
+      <path d="M64 95 L136 95" fill="none" stroke="currentColor" strokeWidth="1.5" />
+      <path d="M141 83 L109 42" fill="none" stroke="currentColor" strokeWidth="1.5" />
+      <circle cx="100" cy="30" r="4" fill="currentColor" opacity="0.85" />
+      <circle cx="50" cy="95" r="4" fill="currentColor" opacity="0.5" />
+      <circle cx="150" cy="95" r="4" fill="currentColor" opacity="0.5" />
+    </svg>
+  ),
   gvvb: (
     <svg viewBox="0 0 200 120" className="h-full w-full" preserveAspectRatio="xMidYMid slice">
       <line x1="0" y1="60" x2="200" y2="60" stroke="currentColor" strokeWidth="1.5" />

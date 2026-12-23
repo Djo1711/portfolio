@@ -32,6 +32,19 @@ export const fr: SiteContent = {
     intro: "Quelques projets perso que je code et j'héberge moi-même, et des projets de groupe faits pendant mes études.",
     items: [
       {
+        id: "trouvetontaf",
+        name: "TrouveTonTaf",
+        domain: "github.com/Djo1711/trouvetontaf",
+        problem:
+          "J'ai lancé TrouveTonTaf pour organiser ma recherche d'emploi, apprendre Go par la pratique et progresser comme AI engineer. J'ai délégué le MVP (back, front) à l'IA pour me concentrer sur la partie agent : une boucle tool-use sur l'API Claude, écrite à la main et sans framework, pour comprendre chaque mécanisme.",
+        stack: ["Go", "PostgreSQL + pgvector", "sqlc + goose", "templ + htmx", "API Claude", "Docker"],
+        angle:
+          "Le suivi des candidatures et la connexion Gmail (lecture seule) fonctionnent déjà. Prochaine étape : l'agent Gmail, puis un RAG pour recommander des offres et sourcer des lettres de motivation.",
+        liveUrl: null,
+        githubUrl: "https://github.com/Djo1711/trouvetontaf",
+        status: "En cours",
+      },
+      {
         id: "gvvb",
         name: "GVVB",
         domain: "gvvb.fr",

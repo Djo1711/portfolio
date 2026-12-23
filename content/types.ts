@@ -35,6 +35,7 @@ export interface ProjectContent {
   liveUrl: string | null;
   githubUrl: string | null;
   logo?: string;
+  status?: string;
 }
 
 export interface ProjectsContent {

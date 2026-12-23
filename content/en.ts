@@ -32,6 +32,19 @@ export const en: SiteContent = {
     intro: "A few personal projects I build and host myself, plus some group projects from school.",
     items: [
       {
+        id: "trouvetontaf",
+        name: "TrouveTonTaf",
+        domain: "github.com/Djo1711/trouvetontaf",
+        problem:
+          "I started TrouveTonTaf to organize my job search, learn Go by building something real, and grow as an AI engineer. I delegated the MVP (backend, frontend) to AI so I could focus on the agent: a tool-use loop on the Claude API, written by hand with no framework, to understand every mechanism.",
+        stack: ["Go", "PostgreSQL + pgvector", "sqlc + goose", "templ + htmx", "Claude API", "Docker"],
+        angle:
+          "Application tracking and read-only Gmail access already work. Next up: the Gmail agent, then a RAG to recommend job postings and source cover letters.",
+        liveUrl: null,
+        githubUrl: "https://github.com/Djo1711/trouvetontaf",
+        status: "In progress",
+      },
+      {
         id: "gvvb",
         name: "GVVB",
         domain: "gvvb.fr",

@@ -6,6 +6,11 @@ export function ProjectCard({ project }: { project: ProjectContent }) {
   return (
     <article className="flex h-full flex-col overflow-hidden rounded-2xl border border-line bg-paper-raised">
       <div className="relative flex aspect-[16/10] w-full items-center justify-center overflow-hidden border-b border-line bg-paper">
+        {project.status && (
+          <span className="absolute left-3 top-3 z-10 rounded-full bg-accent px-2.5 py-1 text-xs font-medium text-paper">
+            {project.status}
+          </span>
+        )}
         {project.logo ? (
           <div className="relative h-2/3 w-2/3">
             <Image
